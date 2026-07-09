@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>12번가 클론</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Material Icons for generic icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <!-- Top Utility -->
+      <div class="header-top">
+        <div class="inner">
+          <ul class="top-menu">
+            <li><a href="#">로그인</a></li>
+            <li><a href="#">회원가입</a></li>
+            <li><a href="#">마이페이지</a></li>
+            <li><a href="#">고객센터</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Main Header -->
+      <div class="header-main">
+        <div class="inner">
+          <h1 class="logo"><a href="#">12st<span>.co.kr</span></a></h1>
+          <div class="search-wrap">
+            <input type="text" class="search-input" placeholder="원하시는 상품을 검색해보세요">
+            <button class="search-btn"><span class="material-icons">search</span></button>
+          </div>
+          <div class="header-util">
+            <a href="#" class="util-btn"><span class="material-icons">favorite_border</span>찜</a>
+            <a href="#" class="util-btn"><span class="material-icons">shopping_cart</span>장바구니</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- GNB -->
+      <nav class="gnb-wrap">
+        <div class="inner">
+          <div class="all-category-wrap">
+            <button class="all-category-btn">
+              <span class="material-icons">menu</span> 전체카테고리
+            </button>
+            <div class="category-dropdown">
+              <ul>
+                <li><a href="#">브랜드패션</a></li>
+                <li><a href="#">의류</a></li>
+                <li><a href="#">잡화/뷰티</a></li>
+                <li><a href="#">식품/유아동</a></li>
+                <li><a href="#">가구/생활</a></li>
+                <li><a href="#">레저/자동차</a></li>
+                <li><a href="#">디지털/가전</a></li>
+                <li><a href="#">도서/취미</a></li>
+              </ul>
+            </div>
+          </div>
+          <ul class="gnb">
+            <li><a href="best.html">베스트</a></li>
+            <li><a href="shocking_deal.html">쇼킹딜</a></li>
+            <li><a href="#">마트플러스</a></li>
+            <li><a href="#">쿠폰/기획전</a></li>
+            <li class="divider">|</li>
+            <li><a href="#">9900원샵</a></li>
+            <li><a href="#">리퍼블리</a></li>
+            <li><a href="#">T 공식대리점</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main class="main-content">
+      <!-- Hero Banner -->
+      <section class="hero-banner">
+        <div class="slider-wrap">
+          <div class="slides">
+            <div class="slide" style="background-color: #ffcccc;">
+              <div class="inner">
+                <h2>여름맞이 빅세일</h2>
+                <p>최대 70% 할인 특가</p>
+              </div>
+            </div>
+            <div class="slide" style="background-color: #cce5ff;">
+              <div class="inner">
+                <h2>시원한 바캉스룩</h2>
+                <p>이번 여름 준비는 12번가에서!</p>
+              </div>
+            </div>
+            <div class="slide" style="background-color: #d4edda;">
+              <div class="inner">
+                <h2>초특가 아마존 위크</h2>
+                <p>해외직구 무료배송</p>
+              </div>
+            </div>
+          </div>
+          <button class="slide-btn prev"><span class="material-icons">chevron_left</span></button>
+          <button class="slide-btn next"><span class="material-icons">chevron_right</span></button>
+          <div class="slide-pagination">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quick Menu (Icons) -->
+      <section class="quick-menu inner">
+        <div class="icon-item">
+          <div class="icon-circle" style="background-color: #f1f2f6;"><span class="material-icons">local_shipping</span></div>
+          <p>슈팅배송</p>
+        </div>
+        <div class="icon-item">
+          <div class="icon-circle" style="background-color: #fff0f1; color: #ff3232;"><span class="material-icons">schedule</span></div>
+          <p>타임딜</p>
+        </div>
+        <div class="icon-item">
+          <div class="icon-circle" style="background-color: #e3f2fd;"><span class="material-icons">flight_takeoff</span></div>
+          <p>여행/티켓</p>
+        </div>
+        <div class="icon-item">
+          <div class="icon-circle" style="background-color: #fce4ec;"><span class="material-icons">redeem</span></div>
+          <p>선물하기</p>
+        </div>
+        <div class="icon-item">
+          <div class="icon-circle" style="background-color: #f3e5f5;"><span class="material-icons">star</span></div>
+          <p>베스트</p>
+        </div>
+        <div class="icon-item">
+          <div class="icon-circle" style="background-color: #e8f5e9;"><span class="material-icons">restaurant</span></div>
+          <p>신선밥상</p>
+        </div>
+      </section>
+
+      <!-- Time Deal -->
+      <section class="time-deal inner">
+        <div class="section-header">
+          <h3>오늘의 타임딜 <span class="timer" id="time-deal-timer">00:00:00</span></h3>
+          <a href="#" class="more-btn">더보기 ></a>
+        </div>
+        <div class="product-grid">
+          <!-- Item 1 -->
+          <div class="product-item" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+            <div class="thumb" style="background-image: url('./images/bedding.jpg');"></div>
+            <div class="info">
+              <span class="badge">무료배송</span>
+              <p class="title">[특가] 시원한 여름 홑이불 / 쿨매트 모음전</p>
+              <div class="price-wrap">
+                <span class="discount">35%</span>
+                <span class="price">15,900<span class="unit">원</span></span>
+              </div>
+            </div>
+          </div>
+          <!-- Item 2 -->
+          <div class="product-item" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+            <div class="thumb" style="background-image: url('./images/phone.jpg');"></div>
+            <div class="info">
+              <span class="badge">무료배송</span>
+              <p class="title">삼성 갤럭시 S24 울트라 자급제 256GB</p>
+              <div class="price-wrap">
+                <span class="discount">10%</span>
+                <span class="price">1,490,000<span class="unit">원</span></span>
+              </div>
+            </div>
+          </div>
+          <!-- Item 3 -->
+          <div class="product-item" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+            <div class="thumb" style="background-image: url('./images/water.jpg');"></div>
+            <div class="info">
+              <span class="badge">슈팅배송</span>
+              <p class="title">제주 삼다수 2L x 12병 세트</p>
+              <div class="price-wrap">
+                <span class="discount">20%</span>
+                <span class="price">11,500<span class="unit">원</span></span>
+              </div>
+            </div>
+          </div>
+          <!-- Item 4 -->
+          <div class="product-item" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+            <div class="thumb" style="background-image: url('./images/toilet_paper.jpg');"></div>
+            <div class="info">
+              <span class="badge">슈팅배송</span>
+              <p class="title">크리넥스 3겹 데코앤소프트 30m x 30롤</p>
+              <div class="price-wrap">
+                <span class="discount">25%</span>
+                <span class="price">18,900<span class="unit">원</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Recommended -->
+      <section class="recommended inner">
+        <div class="section-header">
+          <h3>나를 위한 추천상품</h3>
+        </div>
+        <div class="product-grid">
+          <!-- Item 1 -->
+          <div class="product-item" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+            <div class="thumb" style="background-image: url('./images/t-shirt.jpg');"></div>
+            <div class="info">
+              <p class="title">무지 반팔 티셔츠 남녀공용 오버핏 특가</p>
+              <div class="price-wrap">
+                <span class="price">9,900<span class="unit">원</span></span>
+              </div>
+            </div>
+          </div>
+          <!-- Item 2 -->
+          <div class="product-item" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+            <div class="thumb" style="background-image: url('./images/apple.jpg');"></div>
+            <div class="info">
+              <p class="title">햇사과 5kg 가정용 흠과 특가</p>
+              <div class="price-wrap">
+                <span class="discount">15%</span>
+                <span class="price">19,900<span class="unit">원</span></span>
+              </div>
+            </div>
+          </div>
+          <!-- Item 3 -->
+          <div class="product-item" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+            <div class="thumb" style="background-image: url('./images/air_purifier.jpg');"></div>
+            <div class="info">
+              <p class="title">LG 퓨리케어 공기청정기 특가 할인</p>
+              <div class="price-wrap">
+                <span class="discount">5%</span>
+                <span class="price">450,000<span class="unit">원</span></span>
+              </div>
+            </div>
+          </div>
+          <!-- Item 4 -->
+          <div class="product-item" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+            <div class="thumb" style="background-image: url('./images/shoes.jpg');"></div>
+            <div class="info">
+              <p class="title">나이키 에어포스 1 '07 화이트</p>
+              <div class="price-wrap">
+                <span class="price">139,000<span class="unit">원</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-top inner">
+        <ul class="footer-links">
+          <li><a href="#">회사소개</a></li>
+          <li><a href="#">이용약관</a></li>
+          <li><a href="#"><strong>개인정보처리방침</strong></a></li>
+          <li><a href="#">청소년보호정책</a></li>
+          <li><a href="#">고객센터</a></li>
+        </ul>
+      </div>
+      <div class="footer-main inner">
+        <div class="company-info">
+          <h3>주식회사 12번가 클론</h3>
+          <p>서울특별시 중구 한강대로 416 (남대문로5가, 서울스퀘어)</p>
+          <p>대표이사 : 홍길동 | 사업자등록번호 : 123-45-67890 <a href="#">사업자정보확인</a></p>
+          <p>통신판매업신고 : 제 2026-서울중구-0001호</p>
+          <p class="copyright">Copyright © 12Street Co.,Ltd. All Rights Reserved.</p>
+        </div>
+        <div class="cs-info">
+          <h3>고객센터 1599-0110</h3>
+          <p>평일 09:00 ~ 18:00 (주말 및 공휴일 휴무)</p>
+          <p>이메일 : cs@clone12st.co.kr</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

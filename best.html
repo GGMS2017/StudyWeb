@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>12번가 베스트</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Material Icons for generic icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <!-- Top Utility -->
+      <div class="header-top">
+        <div class="inner">
+          <ul class="top-menu">
+            <li><a href="#">로그인</a></li>
+            <li><a href="#">회원가입</a></li>
+            <li><a href="#">마이페이지</a></li>
+            <li><a href="#">고객센터</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Main Header -->
+      <div class="header-main">
+        <div class="inner">
+          <h1 class="logo"><a href="index.html">12st<span>.co.kr</span></a></h1>
+          <div class="search-wrap">
+            <input type="text" class="search-input" placeholder="원하시는 상품을 검색해보세요">
+            <button class="search-btn"><span class="material-icons">search</span></button>
+          </div>
+          <div class="header-util">
+            <a href="#" class="util-btn"><span class="material-icons">favorite_border</span>찜</a>
+            <a href="#" class="util-btn"><span class="material-icons">shopping_cart</span>장바구니</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- GNB -->
+      <nav class="gnb-wrap">
+        <div class="inner">
+          <div class="all-category-wrap">
+            <button class="all-category-btn">
+              <span class="material-icons">menu</span> 전체카테고리
+            </button>
+            <div class="category-dropdown">
+              <ul>
+                <li><a href="#">브랜드패션</a></li>
+                <li><a href="#">의류</a></li>
+                <li><a href="#">잡화/뷰티</a></li>
+                <li><a href="#">식품/유아동</a></li>
+                <li><a href="#">가구/생활</a></li>
+                <li><a href="#">레저/자동차</a></li>
+                <li><a href="#">디지털/가전</a></li>
+                <li><a href="#">도서/취미</a></li>
+              </ul>
+            </div>
+          </div>
+          <ul class="gnb">
+            <li><a href="best.html" class="active-page">베스트</a></li>
+            <li><a href="shocking_deal.html">쇼킹딜</a></li>
+            <li><a href="#">마트플러스</a></li>
+            <li><a href="#">쿠폰/기획전</a></li>
+            <li class="divider">|</li>
+            <li><a href="#">9900원샵</a></li>
+            <li><a href="#">리퍼블리</a></li>
+            <li><a href="#">T 공식대리점</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- BEST MAIN -->
+    <main class="best-content inner">
+      <div class="best-header">
+        <h2>베스트</h2>
+        <ul class="best-category-tabs">
+          <li class="active">종합</li>
+          <li>브랜드패션</li>
+          <li>마트</li>
+          <li>디지털</li>
+          <li>도서</li>
+        </ul>
+      </div>
+
+      <div class="best-product-grid">
+        <!-- Rank 1 -->
+        <div class="product-item ranked" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+          <div class="thumb" style="background-image: url('./images/t-shirt.jpg');">
+            <div class="rank-badge rank-1">1</div>
+          </div>
+          <div class="info">
+            <span class="badge">슈팅배송</span>
+            <p class="title">[랭킹1위] 여름맞이 초특가 반팔 티셔츠 모음</p>
+            <div class="price-wrap">
+              <span class="discount">50%</span>
+              <span class="price">9,900<span class="unit">원</span></span>
+            </div>
+          </div>
+        </div>
+        <!-- Rank 2 -->
+        <div class="product-item ranked" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+          <div class="thumb" style="background-image: url('./images/water.jpg');">
+            <div class="rank-badge rank-2">2</div>
+          </div>
+          <div class="info">
+            <p class="title">제주 삼다수 생수 2L x 24병 무료배송</p>
+            <div class="price-wrap">
+              <span class="discount">10%</span>
+              <span class="price">19,900<span class="unit">원</span></span>
+            </div>
+          </div>
+        </div>
+        <!-- Rank 3 -->
+        <div class="product-item ranked" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+          <div class="thumb" style="background-image: url('./images/toilet_paper.jpg');">
+            <div class="rank-badge rank-3">3</div>
+          </div>
+          <div class="info">
+            <span class="badge">슈팅배송</span>
+            <p class="title">크리넥스 3겹 데코 롤휴지 30m 30롤</p>
+            <div class="price-wrap">
+              <span class="discount">15%</span>
+              <span class="price">18,500<span class="unit">원</span></span>
+            </div>
+          </div>
+        </div>
+        <!-- Rank 4 -->
+        <div class="product-item ranked" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+          <div class="thumb" style="background-image: url('./images/phone.jpg');">
+            <div class="rank-badge">4</div>
+          </div>
+          <div class="info">
+            <p class="title">삼성 갤럭시 북4 프로 특가</p>
+            <div class="price-wrap">
+              <span class="discount">5%</span>
+              <span class="price">1,450,000<span class="unit">원</span></span>
+            </div>
+          </div>
+        </div>
+        <!-- Rank 5 -->
+        <div class="product-item ranked" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+          <div class="thumb" style="background-image: url('./images/shoes.jpg');">
+            <div class="rank-badge">5</div>
+          </div>
+          <div class="info">
+            <span class="badge">무료배송</span>
+            <p class="title">나이키 에어포스 1 '07 화이트</p>
+            <div class="price-wrap">
+              <span class="price">139,000<span class="unit">원</span></span>
+            </div>
+          </div>
+        </div>
+        <!-- Rank 6 -->
+        <div class="product-item ranked" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+          <div class="thumb" style="background-image: url('./images/shin_ramyun.jpg');">
+            <div class="rank-badge">6</div>
+          </div>
+          <div class="info">
+            <p class="title">농심 신라면 120g x 40개</p>
+            <div class="price-wrap">
+              <span class="discount">12%</span>
+              <span class="price">28,000<span class="unit">원</span></span>
+            </div>
+          </div>
+        </div>
+        <!-- Rank 7 -->
+        <div class="product-item ranked" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+          <div class="thumb" style="background-image: url('./images/apple.jpg');">
+            <div class="rank-badge">7</div>
+          </div>
+          <div class="info">
+            <p class="title">햇사과 가정용 흠과 5kg</p>
+            <div class="price-wrap">
+              <span class="discount">20%</span>
+              <span class="price">16,000<span class="unit">원</span></span>
+            </div>
+          </div>
+        </div>
+        <!-- Rank 8 -->
+        <div class="product-item ranked" onclick="location.href='product_detail.html'" style="cursor: pointer;">
+          <div class="thumb" style="background-image: url('./images/air_purifier.jpg');">
+            <div class="rank-badge">8</div>
+          </div>
+          <div class="info">
+            <p class="title">LG 퓨리케어 360 공기청정기</p>
+            <div class="price-wrap">
+              <span class="price">420,000<span class="unit">원</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-top inner">
+        <ul class="footer-links">
+          <li><a href="#">회사소개</a></li>
+          <li><a href="#">이용약관</a></li>
+          <li><a href="#"><strong>개인정보처리방침</strong></a></li>
+          <li><a href="#">청소년보호정책</a></li>
+          <li><a href="#">고객센터</a></li>
+        </ul>
+      </div>
+      <div class="footer-main inner">
+        <div class="company-info">
+          <h3>주식회사 12번가 클론</h3>
+          <p>서울특별시 중구 한강대로 416 (남대문로5가, 서울스퀘어)</p>
+          <p>대표이사 : 홍길동 | 사업자등록번호 : 123-45-67890 <a href="#">사업자정보확인</a></p>
+          <p>통신판매업신고 : 제 2026-서울중구-0001호</p>
+          <p class="copyright">Copyright © 12Street Co.,Ltd. All Rights Reserved.</p>
+        </div>
+        <div class="cs-info">
+          <h3>고객센터 1599-0110</h3>
+          <p>평일 09:00 ~ 18:00 (주말 및 공휴일 휴무)</p>
+          <p>이메일 : cs@clone12st.co.kr</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

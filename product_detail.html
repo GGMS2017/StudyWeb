@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>12번가 상품 상세</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Material Icons for generic icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <!-- Top Utility -->
+      <div class="header-top">
+        <div class="inner">
+          <ul class="top-menu">
+            <li><a href="#">로그인</a></li>
+            <li><a href="#">회원가입</a></li>
+            <li><a href="#">마이페이지</a></li>
+            <li><a href="#">고객센터</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Main Header -->
+      <div class="header-main">
+        <div class="inner">
+          <h1 class="logo"><a href="index.html">12st<span>.co.kr</span></a></h1>
+          <div class="search-wrap">
+            <input type="text" class="search-input" placeholder="원하시는 상품을 검색해보세요">
+            <button class="search-btn"><span class="material-icons">search</span></button>
+          </div>
+          <div class="header-util">
+            <a href="#" class="util-btn"><span class="material-icons">favorite_border</span>찜</a>
+            <a href="#" class="util-btn"><span class="material-icons">shopping_cart</span>장바구니</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- GNB -->
+      <nav class="gnb-wrap">
+        <div class="inner">
+          <div class="all-category-wrap">
+            <button class="all-category-btn">
+              <span class="material-icons">menu</span> 전체카테고리
+            </button>
+            <div class="category-dropdown">
+              <ul>
+                <li><a href="#">브랜드패션</a></li>
+                <li><a href="#">의류</a></li>
+                <li><a href="#">잡화/뷰티</a></li>
+                <li><a href="#">식품/유아동</a></li>
+                <li><a href="#">가구/생활</a></li>
+                <li><a href="#">레저/자동차</a></li>
+                <li><a href="#">디지털/가전</a></li>
+                <li><a href="#">도서/취미</a></li>
+              </ul>
+            </div>
+          </div>
+          <ul class="gnb">
+            <li><a href="best.html">베스트</a></li>
+            <li><a href="shocking_deal.html">쇼킹딜</a></li>
+            <li><a href="#">마트플러스</a></li>
+            <li><a href="#">쿠폰/기획전</a></li>
+            <li class="divider">|</li>
+            <li><a href="#">9900원샵</a></li>
+            <li><a href="#">리퍼블리</a></li>
+            <li><a href="#">T 공식대리점</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- PRODUCT DETAIL MAIN -->
+    <main class="product-detail-content inner">
+      <div class="detail-top-section">
+        <!-- Left Side: Gallery -->
+        <div class="detail-left">
+          <div class="main-thumb">
+            <img src="https://via.placeholder.com/500" alt="메인 상품 이미지">
+          </div>
+          <ul class="sub-thumb-list">
+            <li><img src="https://via.placeholder.com/90/111" alt="서브 이미지 1"></li>
+            <li><img src="https://via.placeholder.com/90/333" alt="서브 이미지 2"></li>
+            <li><img src="https://via.placeholder.com/90/555" alt="서브 이미지 3"></li>
+            <li><img src="https://via.placeholder.com/90/777" alt="서브 이미지 4"></li>
+            <li><img src="https://via.placeholder.com/90/999" alt="서브 이미지 5"></li>
+          </ul>
+        </div>
+
+        <!-- Right Side: Info -->
+        <div class="detail-right">
+          <h2 class="product-title">[특가] 여름맞이 베스트 상품 기획전 단독할인</h2>
+          
+          <div class="product-review">
+            <span class="material-icons star">star</span>
+            <span class="material-icons star">star</span>
+            <span class="material-icons star">star</span>
+            <span class="material-icons star">star</span>
+            <span class="material-icons star-half">star_half</span>
+            <span class="review-count">리뷰 1,234건</span>
+          </div>
+
+          <div class="product-price-info">
+            <div class="original">
+              <span class="original-price">39,900</span>원
+            </div>
+            <div class="final">
+              <span class="discount-rate">25%</span>
+              <span class="final-price">29,900</span><span class="unit">원</span>
+            </div>
+          </div>
+
+          <div class="product-delivery-info">
+            <p class="fee"><span class="label">배송비</span> 무료배송</p>
+            <p class="eta"><span class="label">도착예정</span> 내일(수) 도착 보장</p>
+          </div>
+
+          <div class="product-options">
+            <select id="color-select" class="option-select">
+              <option value="" disabled selected>색상을 선택하세요</option>
+              <option value="블랙">블랙</option>
+              <option value="화이트">화이트</option>
+              <option value="네이비">네이비</option>
+            </select>
+            
+            <select id="size-select" class="option-select" disabled>
+              <option value="" disabled selected>사이즈를 선택하세요</option>
+              <option value="S">S</option>
+              <option value="M">M</option>
+              <option value="L">L</option>
+              <option value="XL">XL</option>
+            </select>
+          </div>
+
+          <div id="selected-items-list" class="selected-items-list">
+            <!-- Dynamically populated by JS -->
+          </div>
+
+          <div class="total-price-wrap">
+            총 결제 금액: <strong id="total-price-text">0</strong>원
+          </div>
+
+          <div class="product-actions">
+            <button class="btn-cart" onclick="alert('장바구니에 담겼습니다.')">장바구니 담기</button>
+            <button class="btn-buy" onclick="alert('구매 페이지로 이동합니다.')">구매하기</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Section: Tabs and Content -->
+      <div class="detail-bottom-section">
+        <!-- Sticky Tabs -->
+        <div class="detail-tabs">
+          <ul class="tab-menu">
+            <li><a href="#tab-detail" class="active" data-tab="tab-detail">상세정보</a></li>
+            <li><a href="#tab-review" data-tab="tab-review">리뷰</a></li>
+            <li><a href="#tab-qna" data-tab="tab-qna">Q&A</a></li>
+            <li><a href="#tab-policy" data-tab="tab-policy">반품/교환안내</a></li>
+          </ul>
+        </div>
+
+        <!-- Tab Contents -->
+        <div class="tab-content-wrap">
+          <!-- Detail Content -->
+          <div id="tab-detail" class="tab-content active">
+            <div class="detail-image-wrap" style="text-align: center; margin-top: 40px;">
+              <img src="https://via.placeholder.com/860x2500/f5f5f5/cccccc?text=Product+Detail+Description+Image" alt="상품 상세 설명" style="max-width: 100%;">
+            </div>
+          </div>
+
+          <!-- Review Content -->
+          <div id="tab-review" class="tab-content">
+            <h3 class="content-title">고객 리뷰</h3>
+            <ul class="review-list">
+              <li>
+                <div class="review-header">
+                  <div class="stars">
+                    <span class="material-icons">star</span><span class="material-icons">star</span><span class="material-icons">star</span><span class="material-icons">star</span><span class="material-icons">star</span>
+                  </div>
+                  <span class="author">user***</span>
+                  <span class="date">2026.07.09</span>
+                </div>
+                <p class="review-text">색상도 화면 그대로고 사이즈도 정사이즈라 딱 맞아요! 배송도 빨라서 아주 만족합니다. 다음에도 또 구매할게요~</p>
+              </li>
+              <li>
+                <div class="review-header">
+                  <div class="stars">
+                    <span class="material-icons">star</span><span class="material-icons">star</span><span class="material-icons">star</span><span class="material-icons">star</span><span class="material-icons">star_half</span>
+                  </div>
+                  <span class="author">clon***</span>
+                  <span class="date">2026.07.08</span>
+                </div>
+                <p class="review-text">가성비 최고입니다. 재질도 나쁘지 않고 마감 처리도 훌륭하네요. 핏이 예쁩니다.</p>
+              </li>
+              <li>
+                <div class="review-header">
+                  <div class="stars">
+                    <span class="material-icons">star</span><span class="material-icons">star</span><span class="material-icons">star</span><span class="material-icons">star</span><span class="material-icons">star_border</span>
+                  </div>
+                  <span class="author">test***</span>
+                  <span class="date">2026.07.05</span>
+                </div>
+                <p class="review-text">생각보다 두께감이 있어서 한여름에 입기는 조금 더울 수 있지만 그만큼 튼튼해 보여서 좋습니다.</p>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Q&A Content -->
+          <div id="tab-qna" class="tab-content">
+            <h3 class="content-title">Q&A</h3>
+            <div class="empty-state">등록된 상품 문의가 없습니다.</div>
+          </div>
+
+          <!-- Policy Content -->
+          <div id="tab-policy" class="tab-content">
+            <h3 class="content-title">반품/교환 안내</h3>
+            <div class="policy-text">
+              <p>- 반품/교환 배송비: 반품 3,000원 / 교환 6,000원 (도서산간 지역 추가 운임 발생)</p>
+              <p>- 반품/교환 가능 기간: 구매자 단순 변심은 상품 수령 후 7일 이내 (구매자 반품 배송비 부담)</p>
+              <p>- 표시/광고와 상이, 상품 하자의 경우 상품 수령 후 3개월 이내 혹은 표시/광고와 다른 사실을 안 날로부터 30일 이내</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-top inner">
+        <ul class="footer-links">
+          <li><a href="#">회사소개</a></li>
+          <li><a href="#">이용약관</a></li>
+          <li><a href="#"><strong>개인정보처리방침</strong></a></li>
+          <li><a href="#">청소년보호정책</a></li>
+          <li><a href="#">고객센터</a></li>
+        </ul>
+      </div>
+      <div class="footer-main inner">
+        <div class="company-info">
+          <h3>주식회사 12번가 클론</h3>
+          <p>서울특별시 중구 한강대로 416 (남대문로5가, 서울스퀘어)</p>
+          <p>대표이사 : 홍길동 | 사업자등록번호 : 123-45-67890 <a href="#">사업자정보확인</a></p>
+          <p>통신판매업신고 : 제 2026-서울중구-0001호</p>
+          <p class="copyright">Copyright © 12Street Co.,Ltd. All Rights Reserved.</p>
+        </div>
+        <div class="cs-info">
+          <h3>고객센터 1599-0110</h3>
+          <p>평일 09:00 ~ 18:00 (주말 및 공휴일 휴무)</p>
+          <p>이메일 : cs@clone12st.co.kr</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+    <script type="module" src="./product_detail.js"></script>
+  </body>
+</html>

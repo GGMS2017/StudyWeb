@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>12번가 쇼킹딜</title>
+    <link rel="stylesheet" href="./style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Material Icons for generic icons -->
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header class="header">
+      <!-- Top Utility -->
+      <div class="header-top">
+        <div class="inner">
+          <ul class="top-menu">
+            <li><a href="#">로그인</a></li>
+            <li><a href="#">회원가입</a></li>
+            <li><a href="#">마이페이지</a></li>
+            <li><a href="#">고객센터</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Main Header -->
+      <div class="header-main">
+        <div class="inner">
+          <h1 class="logo"><a href="index.html">12st<span>.co.kr</span></a></h1>
+          <div class="search-wrap">
+            <input type="text" class="search-input" placeholder="원하시는 상품을 검색해보세요">
+            <button class="search-btn"><span class="material-icons">search</span></button>
+          </div>
+          <div class="header-util">
+            <a href="#" class="util-btn"><span class="material-icons">favorite_border</span>찜</a>
+            <a href="#" class="util-btn"><span class="material-icons">shopping_cart</span>장바구니</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- GNB -->
+      <nav class="gnb-wrap">
+        <div class="inner">
+          <div class="all-category-wrap">
+            <button class="all-category-btn">
+              <span class="material-icons">menu</span> 전체카테고리
+            </button>
+            <div class="category-dropdown">
+              <ul>
+                <li><a href="#">브랜드패션</a></li>
+                <li><a href="#">의류</a></li>
+                <li><a href="#">잡화/뷰티</a></li>
+                <li><a href="#">식품/유아동</a></li>
+                <li><a href="#">가구/생활</a></li>
+                <li><a href="#">레저/자동차</a></li>
+                <li><a href="#">디지털/가전</a></li>
+                <li><a href="#">도서/취미</a></li>
+              </ul>
+            </div>
+          </div>
+          <ul class="gnb">
+            <li><a href="best.html">베스트</a></li>
+            <li><a href="shocking_deal.html" class="active-page">쇼킹딜</a></li>
+            <li><a href="#">마트플러스</a></li>
+            <li><a href="#">쿠폰/기획전</a></li>
+            <li class="divider">|</li>
+            <li><a href="#">9900원샵</a></li>
+            <li><a href="#">리퍼블리</a></li>
+            <li><a href="#">T 공식대리점</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <!-- SHOCKING DEAL MAIN (Wireframe Layout) -->
+    <main class="shocking-content inner">
+      <!-- Shocking Deal Sub GNB -->
+      <div class="shocking-sub-gnb">
+        <ul>
+          <li class="shocking-category-wrap">
+            <a href="#" class="shocking-category-btn">쇼킹딜 카테고리 <span class="arrow">▼</span></a>
+            <div class="shocking-category-dropdown">
+              <div class="dropdown-group">
+                <h4>패션/뷰티</h4>
+                <a href="#">여성의류</a>
+                <a href="#">남성의류</a>
+                <a href="#">뷰티/화장품</a>
+              </div>
+              <div class="dropdown-group">
+                <h4>마트/유아동</h4>
+                <a href="#">식품</a>
+                <a href="#">생활용품</a>
+                <a href="#">유아동/출산</a>
+              </div>
+              <div class="dropdown-group">
+                <h4>리빙/레저</h4>
+                <a href="#">가구/인테리어</a>
+                <a href="#">스포츠/레저</a>
+                <a href="#">자동차/공구</a>
+              </div>
+              <div class="dropdown-group">
+                <h4>디지털/가전</h4>
+                <a href="#">휴대폰/악세서리</a>
+                <a href="#">컴퓨터/게임</a>
+                <a href="#">계절가전</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="#" class="active">오늘의 딜</a></li>
+          <li><a href="#">베스트</a></li>
+          <li><a href="#">타임딜</a></li>
+          <li><a href="#">패션/뷰티</a></li>
+          <li><a href="#">마트/유아동</a></li>
+          <li><a href="#">리빙/레저</a></li>
+          <li><a href="#">디지털/가전</a></li>
+        </ul>
+      </div>
+
+      <!-- Main Banner Slider -->
+      <section class="hero-banner shocking-banner">
+        <div class="slider-wrap">
+          <div class="slides">
+            <div class="slide" style="background-color: #ffe4e1;">
+              <div class="inner">
+                <h2>쇼킹딜 단독특가</h2>
+                <p>매일 매일 쏟아지는 파격 할인!</p>
+              </div>
+            </div>
+            <div class="slide" style="background-color: #e6e6fa;">
+              <div class="inner">
+                <h2>긴급공수 아이템</h2>
+                <p>놓치면 후회할 한정수량 특가</p>
+              </div>
+            </div>
+            <div class="slide" style="background-color: #f0fff0;">
+              <div class="inner">
+                <h2>브랜드 베스트</h2>
+                <p>믿고 사는 인기 브랜드 모음전</p>
+              </div>
+            </div>
+          </div>
+          <button class="slide-btn prev"><span class="material-icons">chevron_left</span></button>
+          <button class="slide-btn next"><span class="material-icons">chevron_right</span></button>
+          <div class="slide-pagination">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+        </div>
+      </section>
+      
+      <div id="shocking-product-list" class="shocking-grid">
+        <!-- Rendered by shocking_deal.js -->
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-top inner">
+        <ul class="footer-links">
+          <li><a href="#">회사소개</a></li>
+          <li><a href="#">이용약관</a></li>
+          <li><a href="#"><strong>개인정보처리방침</strong></a></li>
+          <li><a href="#">청소년보호정책</a></li>
+          <li><a href="#">고객센터</a></li>
+        </ul>
+      </div>
+      <div class="footer-main inner">
+        <div class="company-info">
+          <h3>주식회사 12번가 클론</h3>
+          <p>서울특별시 중구 한강대로 416 (남대문로5가, 서울스퀘어)</p>
+          <p>대표이사 : 홍길동 | 사업자등록번호 : 123-45-67890 <a href="#">사업자정보확인</a></p>
+          <p>통신판매업신고 : 제 2026-서울중구-0001호</p>
+          <p class="copyright">Copyright © 12Street Co.,Ltd. All Rights Reserved.</p>
+        </div>
+        <div class="cs-info">
+          <h3>고객센터 1599-0110</h3>
+          <p>평일 09:00 ~ 18:00 (주말 및 공휴일 휴무)</p>
+          <p>이메일 : cs@clone12st.co.kr</p>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="./main.js"></script>
+    <script type="module" src="./shocking_deal.js"></script>
+  </body>
+</html>
